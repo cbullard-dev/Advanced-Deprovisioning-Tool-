@@ -1,0 +1,6 @@
+{
+  "prettier.useEditorConfig": true,
+  "tabWidth": 2,
+  "useTabs": false,
+  "prettier.useTabs": true
+}
